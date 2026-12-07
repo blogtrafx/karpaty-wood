@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karpaty Wood</title>
+<meta name="description" content="B2B supply of Ukrainian solid oak and ash furniture to distributors, restaurants, hotels and offices in the Czech Republic.">
+<link rel="icon" href="images/logo-icon.webp">
+<link rel="apple-touch-icon" href="images/logo-icon.webp">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Karpaty Wood: solid oak furniture for Czech business">
+<meta property="og:description" content="B2B export of Ukrainian solid oak and ash furniture to the Czech Republic. DAP delivery in 3–5 days, 0% EU duty.">
+<meta property="og:image" content="https://blogtrafx.github.io/karpaty-wood/images/og.jpg">
+<meta property="og:url" content="https://blogtrafx.github.io/karpaty-wood/">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#123a33">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..800&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a B2B trade site, confident and calm
+   IDEA an export spec sheet stamped on a timber crate: dimensions, Incoterms, route
+   PICTURE full-bleed workshop photo, and a route band Lviv → Prague with a moving truck
+   COLOUR white ground, Carpathian spruce #123a33 bands, oak #c4813f, crate-stamp orange #ff5a1f
+   TYPE Unbounded (wide, branded, Cyrillic) + Manrope
+   LAYOUT laptop: photo hero full width, title in lower-left corner, route band under it; phone: title, photo, CTA, route */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e1412);--ink:light-dark(#1b1a17,#ecebe6);--muted:light-dark(#5d5a53,#a9b0ab);
+  --spruce:light-dark(#123a33,#0b2420);--spruce-2:light-dark(#1d5248,#1d5248);--oak:#c4813f;--oak-soft:light-dark(#f6ecdf,#2a2119);
+  --stamp:#ff5a1f;--line:light-dark(#e6e1d8,#26302d);--panel:light-dark(#ffffff,#141c19);--wash:light-dark(#f4f6f4,#121a17)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3,.disp{font-family:Unbounded,"Arial Black",sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.03em}
+h2{font-size:clamp(26px,3.4vw,42px);margin-bottom:14px}
+h3{font-size:19px;font-weight:600;letter-spacing:-.02em}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{color:var(--muted);max-width:620px;font-size:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:4px;font:600 16px Manrope,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s}
+.btn-stamp{background:var(--stamp);color:#fff}
+.btn-stamp:hover{background:#e04812}
+.btn-line{border-color:currentColor;background:transparent;color:inherit}
+.btn-line:hover{background:#fff;color:var(--spruce)}
+:focus-visible{outline:3px solid var(--stamp);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:var(--spruce);color:#fff}
+.nav{display:flex;align-items:center;gap:24px;height:64px;padding-inline:max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto;white-space:nowrap;color:#fff}
+.mark{width:44px;height:44px;border-radius:50%;overflow:hidden;flex:none;background:#c4813f;box-shadow:0 0 0 2px rgba(255,255,255,.15)}
+.mark img{width:100%;height:100%;object-fit:cover;transform:scale(1.13)}
+.wm{display:grid;line-height:1}
+.wm b{font:700 19px Unbounded,sans-serif;letter-spacing:-.02em}
+.wm small{font:600 10.5px Manrope,sans-serif;letter-spacing:.42em;color:var(--oak);margin-top:4px;text-transform:uppercase}
+.menu{display:flex;gap:24px;list-style:none;align-items:center}
+.menu a{text-decoration:none;font-weight:500;opacity:.9}
+.menu a:hover{opacity:1;color:var(--oak)}
+.langs{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:4px;overflow:hidden}
+.langs button{background:none;border:0;color:#fff;font:600 13px Manrope,sans-serif;padding:7px 10px;cursor:pointer;min-width:40px}
+.langs button[aria-pressed=true]{background:var(--oak);color:#1b1a17}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;width:44px;height:44px}
+.burger span{display:block;width:24px;height:2px;background:currentColor;margin:5px auto}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--spruce);min-height:min(88svh,780px);display:grid;align-items:end;overflow:hidden}
+.hero .photo{position:absolute;inset:0;background:url(images/hero.webp) center/cover no-repeat}
+.hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,30,26,.88) 0%,rgba(9,30,26,.55) 45%,rgba(9,30,26,.1) 100%),linear-gradient(0deg,rgba(9,30,26,.7),transparent 45%)}
+.hero svg.grain{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.hero .copy{position:relative;padding:clamp(40px,6vw,72px) max(5vw,16px);max-width:820px}
+.stampmark{display:inline-block;border:2px solid var(--oak);color:var(--oak);font:600 12px Unbounded,sans-serif;letter-spacing:.04em;padding:6px 12px;transform:rotate(-2deg);margin-bottom:20px}
+.hero h1{font-size:clamp(32px,5.2vw,66px);margin-bottom:22px;font-weight:700}
+.hero p{font-size:19px;max-width:560px;opacity:.92;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* route */
+.route{background:var(--oak);color:#1b1a17;padding:26px max(5vw,16px) 22px}
+.route .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+.route .days{font:700 clamp(30px,3.6vw,44px) Unbounded,sans-serif;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.route .days small{display:block;font:600 14px Manrope,sans-serif}
+.track{position:relative;height:74px}
+.track .line{position:absolute;left:6px;right:6px;top:22px;height:4px;background:repeating-linear-gradient(90deg,#1b1a17 0 14px,transparent 14px 22px)}
+.stops{position:absolute;inset:0;display:flex;justify-content:space-between}
+.stop{display:flex;flex-direction:column;align-items:center;gap:6px;width:80px;margin-inline:-34px;text-align:center;font-size:14px;font-weight:600}
+.stop:first-child{align-items:flex-start;margin-left:0;text-align:left}
+.stop:last-child{align-items:flex-end;margin-right:0;text-align:right}
+.stop i{width:16px;height:16px;border-radius:50%;background:#1b1a17;border:3px solid var(--oak);box-shadow:0 0 0 2px #1b1a17;margin-top:16px}
+.stop:last-child i{background:var(--stamp)}
+.truck{position:absolute;top:6px;left:0;width:44px;animation:drive 9s linear infinite}
+@keyframes drive{from{left:0}to{left:calc(100% - 44px)}}
+@media (prefers-reduced-motion:reduce){.truck{animation:none;left:calc(100% - 44px)}}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:28px max(2vw,16px);border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:700 32px Unbounded,sans-serif;letter-spacing:-.03em;color:var(--spruce-2);line-height:1.1}
+:root[data-theme=dark] .facts b{color:var(--oak)}
+.facts span{color:var(--muted);font-size:15px}
+
+/* catalog */
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:0 18px;min-height:44px;font:600 15px Manrope,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--spruce);border-color:var(--spruce);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.pic{aspect-ratio:4/3;background:var(--oak-soft) center/cover no-repeat;position:relative}
+.pic svg{position:absolute;inset:18%;width:64%;height:64%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .tag{z-index:1}
+.pic .tag{position:absolute;left:12px;top:12px;background:var(--stamp);color:#fff;font:700 12.5px Manrope,sans-serif;padding:3px 9px;border-radius:3px}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card p{color:var(--muted);font-size:15.5px;flex:1}
+.spec{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;border-top:1px dashed var(--line);padding-top:12px}
+.spec dt{color:var(--muted)}
+.spec dd{font-weight:600}
+.cardfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px}
+.price{font:700 21px Unbounded,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.price small{font:500 13px Manrope,sans-serif;color:var(--muted)}
+.mini{background:none;border:0;color:var(--stamp);font:700 15px Manrope,sans-serif;cursor:pointer;min-height:44px}
+
+/* calculator */
+.calc-wrap{background:var(--spruce);color:#fff}
+.calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:start;margin-top:30px}
+.panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:6px;padding:26px;display:grid;gap:18px}
+.calc label{display:block;font-size:14px;font-weight:600;margin-bottom:6px;opacity:.9}
+.calc select,.calc input[type=number]{width:100%;min-height:48px;padding:0 14px;font:16px Manrope,sans-serif;border-radius:4px;border:1px solid rgba(255,255,255,.3);background:#0d2d27;color:#fff}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button{flex:1;min-height:46px;border-radius:4px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:600 15px Manrope,sans-serif;cursor:pointer;padding:0 12px}
+.seg button[aria-pressed=true]{background:var(--oak);border-color:var(--oak);color:#1b1a17}
+.qtyrow{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:14px;align-items:center}
+input[type=range]{width:100%;accent-color:var(--oak);height:44px}
+.receipt{background:#fbf7f0;color:#1b1a17;border-radius:6px;padding:26px;position:sticky;top:84px}
+.receipt h3{margin-bottom:12px}
+.receipt table{width:100%;border-collapse:collapse;font-size:15.5px}
+.receipt td{padding:9px 0;border-bottom:1px dashed #d9cfbf}
+.receipt td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.receipt .total td{border-bottom:0;padding-top:14px;font:700 26px Unbounded,sans-serif;letter-spacing:-.03em}
+.warn{background:#fff0e8;color:#9a3412;border-radius:4px;padding:10px 12px;font-size:14px;margin-top:10px}
+.warn[hidden]{display:none}
+.receipt .note{font-size:13px;color:#6b6257;margin:12px 0 16px}
+
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.workshop{aspect-ratio:5/4;border-radius:6px;background:var(--oak-soft) url(images/workshop.webp) center/cover;position:relative;overflow:hidden}
+.workshop .cap{position:absolute;left:14px;bottom:14px;background:var(--panel);color:var(--ink);padding:8px 12px;border-radius:4px;font-size:14px;font-weight:600}
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px;margin-top:26px}
+.points h3{font-size:21px;margin-bottom:4px;display:flex;gap:10px;align-items:center}
+.points h3 svg{width:26px;height:26px;flex:none;color:var(--oak)}
+.points p{color:var(--muted);font-size:15.5px}
+
+/* terms */
+.terms{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:start}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+.tbl table{width:100%;border-collapse:collapse;background:var(--panel)}
+.tbl td{padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15.5px}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td:first-child{font-weight:700;color:var(--spruce-2);width:38%}
+:root[data-theme=dark] .tbl td:first-child{color:var(--oak)}
+.steps{list-style:none;counter-reset:s;display:grid;gap:20px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px}
+.steps li::before{content:counter(s);width:48px;height:48px;border:2px solid var(--stamp);color:var(--stamp);display:grid;place-items:center;font:600 18px Unbounded,sans-serif;border-radius:50%}
+.steps h3{font-size:20px}
+.steps p{color:var(--muted);font-size:15px}
+
+/* market */
+.wash{background:var(--wash)}
+.market{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.bars{display:grid;gap:18px;margin-top:6px}
+.bar b{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px;gap:10px}
+.bar b span{white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:18px;border-radius:2px;background:var(--spruce-2)}
+.bar.ua i{background:var(--stamp)}
+.src{font-size:13px;color:var(--muted);margin-top:14px}
+.src a{color:var(--muted)}
+.langbox{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.langbox span{border:1.5px solid var(--ink);padding:8px 16px;border-radius:999px;font-weight:600}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:860px}
+details{border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+summary{cursor:pointer;padding:18px 20px;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font:500 22px Unbounded,sans-serif;color:var(--stamp);line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 20px 18px;color:var(--muted)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:start}
+.info dl{display:grid;gap:16px;margin-top:22px}
+.info dt{font-size:14px;color:var(--muted)}
+.info dd{font-weight:600;font-size:17px;overflow-wrap:anywhere}
+form{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:26px;display:grid;gap:16px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+form input,form select,form textarea{width:100%;min-height:48px;padding:10px 14px;font:16px Manrope,sans-serif;border:1.5px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+form textarea{min-height:120px;resize:vertical}
+form .hint{font-size:13px;color:var(--muted)}
+.ok{background:#e7f4ee;color:#14532d;border-radius:4px;padding:12px;font-size:15px}
+.ok[hidden]{display:none}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,230px);gap:14px}
+.gi{position:relative;border:0;padding:0;border-radius:6px;overflow:hidden;cursor:zoom-in;background:var(--oak-soft);text-align:left;color:#fff;font:inherit}
+.gi.big{grid-column:span 2;grid-row:span 2}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gi:hover img{transform:scale(1.04)}
+.gi span{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(0deg,rgba(0,0,0,.72),transparent);font-weight:600;font-size:15px}
+dialog#lb{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:100%;margin:auto}
+dialog#lb::backdrop{background:rgba(6,14,12,.88)}
+#lb img{width:100%;max-height:78vh;object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;padding-top:12px}
+#lb button{background:rgba(255,255,255,.12);border:0;color:#fff;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
+#lb button:hover{background:var(--stamp)}
+/* logistics map */
+.logi{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:36px;align-items:stretch}
+.fig{position:relative;min-height:380px;border-radius:6px;background:var(--spruce);overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{paint-order:stroke;stroke:var(--spruce);stroke-width:4px;font-family:Manrope,sans-serif}
+.legend{position:absolute;left:14px;bottom:12px;display:flex;gap:16px;flex-wrap:wrap;color:#fff;font-size:13px}
+.legend i{display:inline-block;width:22px;height:0;border-top:3px solid var(--oak);vertical-align:middle;margin-right:6px}
+.legend i.alt{border-top:3px dashed #9fc3b8}
+.kv{display:grid;gap:0;border-top:1px solid var(--line)}
+.kv div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.kv dt{color:var(--muted)}
+.kv dd{font-weight:700;text-align:right}
+/* finishes */
+.sw{display:inline-block;width:16px;height:16px;border-radius:50%;margin-right:8px;vertical-align:-3px;border:1.5px solid rgba(255,255,255,.6)}
+/* nav state, top button, socials */
+.menu a.active{color:var(--oak);opacity:1}
+#top-btn{position:fixed;right:18px;bottom:18px;z-index:30;width:50px;height:50px;border-radius:50%;border:0;background:var(--stamp);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .2s}
+#top-btn.show{opacity:1;pointer-events:auto}
+.social{display:flex;gap:10px;margin-top:12px}
+.social a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#16352f;color:#fff}
+.social a:hover{background:var(--oak);color:#1b1a17}
+.social svg{width:19px;height:19px;fill:currentColor}
+.dl{display:inline-flex;align-items:center;gap:8px}
+footer{background:#0b211d;color:#c9d3cf;padding:44px max(5vw,16px) 28px;font-size:15px}
+.foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+footer .logo{color:#fff;margin:0 0 6px}
+footer a{color:#f0c79a}
+.legal{margin-top:28px;padding-top:18px;border-top:1px solid #23413a;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}
+.legal strong{color:#fff}
+
+@media (max-width:980px){
+  .logi{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .calc,.terms,.market,.contact{grid-template-columns:minmax(0,1fr)}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts div:nth-child(2){border-right:0}
+  .facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .receipt{position:static}
+}
+@media (max-width:820px){
+  .menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--spruce);flex-direction:column;align-items:stretch;gap:0;padding:6px max(5vw,16px) 18px}
+  .menu.open{display:flex}
+  .menu a{display:block;padding:12px 0}
+  .burger{display:block}
+  .why{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}
+  .gi.big{grid-row:span 1}
+  .fig{min-height:250px}
+  .grid,.row,.points{grid-template-columns:minmax(0,1fr)}
+  .route .in{grid-template-columns:minmax(0,1fr);gap:12px}
+  .stop{font-size:12.5px;width:64px;margin-inline:-26px}
+  .stop.mid2{display:none}
+  .hero{min-height:auto}
+  .hero .copy{padding-top:120px}
+  .facts b{font-size:26px}
+  .langs button{min-width:34px;padding:7px 6px}
+  .nav{gap:10px}
+  .logo{gap:8px}
+  .mark{width:36px;height:36px}
+  .wm b{font-size:15px}
+  .wm small{font-size:9px;letter-spacing:.3em}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a href="#top" class="logo" aria-label="Karpaty Wood">
+      <span class="mark"><img src="images/logo-icon.webp" alt="" width="42" height="42"></span>
+      <span class="wm"><b>KARPATY</b><small>wood</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#catalog" data-i18n="nav.catalog">Catalog</a></li>
+      <li><a href="#calc" data-i18n="nav.calc">Price calculator</a></li>
+      <li><a href="#gallery" data-i18n="nav.gallery">Interiors</a></li>
+      <li><a href="#terms" data-i18n="nav.terms">Terms</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-lang="en" aria-pressed="true">EN</button><button data-lang="cs" aria-pressed="false">CZ</button><button data-lang="uk" aria-pressed="false">UA</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <svg class="grain" id="grain" aria-hidden="true" preserveAspectRatio="none"></svg>
+    <div class="photo" role="img" aria-label="Oak dining set in a furniture workshop"></div>
+    <div class="copy">
+      <div class="stampmark" data-i18n="hero.stamp">MADE IN UKRAINE · DELIVERED TO CZ</div>
+      <h1 data-i18n="hero.title">Solid oak furniture for Czech business</h1>
+      <p data-i18n="hero.text">We supply distributors, restaurants, hotels and offices in the Czech Republic with oak and ash furniture from Carpathian workshops, priced 20–25% below Western European brands.</p>
+      <div class="cta">
+        <a href="#calc" class="btn btn-stamp" data-i18n="hero.cta1">Calculate your order</a>
+        <a href="#catalog" class="btn btn-line" data-i18n="hero.cta2">View catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="route" aria-label="Delivery route">
+    <div class="in">
+      <div class="days">3–5 <span data-i18n="route.days">days</span><small data-i18n="route.sub">Lviv → your door in Czechia</small></div>
+      <div class="track">
+        <div class="line"></div>
+        <svg class="truck" viewBox="0 0 44 22" aria-hidden="true"><rect x="0" y="2" width="28" height="14" rx="1" fill="#1b1a17"/><path d="M29 6h8l5 5v5H29z" fill="#ff5a1f"/><circle cx="8" cy="18" r="3.5" fill="#1b1a17" stroke="#c4813f" stroke-width="1.5"/><circle cx="35" cy="18" r="3.5" fill="#1b1a17" stroke="#c4813f" stroke-width="1.5"/></svg>
+        <div class="stops">
+          <div class="stop"><i></i>Lviv</div>
+          <div class="stop"><i></i>Kraków</div>
+          <div class="stop mid2"><i></i>Ostrava</div>
+          <div class="stop"><i></i>Brno</div>
+          <div class="stop"><i></i>Praha</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div><b>0%</b><span data-i18n="facts.duty">EU import duty under the EU–Ukraine DCFTA</span></div>
+    <div><b>20</b><span data-i18n="facts.moq">units minimum order</span></div>
+    <div><b>5 <span data-i18n="facts.years">yrs</span></b><span data-i18n="facts.warranty">warranty on solid wood frames</span></div>
+    <div><b>24 h</b><span data-i18n="facts.reply">to get a quote in EUR</span></div>
+  </div>
+
+  <section class="band" id="catalog">
+    <div class="in">
+      <div class="head">
+        <div>
+          <h2 data-i18n="cat.title">Catalog</h2>
+          <p class="lead" data-i18n="cat.lead">Kiln-dried oak and ash, finished with EU REACH-compliant oils and lacquers, flat-packed for pallet transport.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter">
+          <button class="chip" data-f="all" aria-pressed="true" data-i18n="f.all">All</button>
+          <button class="chip" data-f="horeca" aria-pressed="false">HoReCa</button>
+          <button class="chip" data-f="office" aria-pressed="false" data-i18n="f.office">Office</button>
+          <button class="chip" data-f="hotel" aria-pressed="false" data-i18n="f.hotel">Hotel</button>
+          <a class="chip dl" href="catalog.pdf" download style="display:inline-flex;align-items:center;text-decoration:none;border-color:var(--stamp);color:var(--stamp)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg><span data-i18n="cat.pdf">Catalog PDF</span></a>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="band calc-wrap" id="calc">
+    <div class="in">
+      <h2 data-i18n="calc.title">Price calculator</h2>
+      <p class="lead" style="color:#cfe0da" data-i18n="calc.lead">Pick a product, wood and quantity to see an indicative B2B price with volume discount, delivery and lead time.</p>
+      <div class="calc">
+        <div class="panel">
+          <div><label for="c-product" data-i18n="calc.product">Product</label><select id="c-product"></select></div>
+          <div><label data-i18n="calc.wood">Wood</label>
+            <div class="seg" id="c-wood"><button data-v="oak" aria-pressed="true" data-i18n="w.oak">Oak</button><button data-v="ash" aria-pressed="false" data-i18n="w.ash">Ash (−8%)</button></div></div>
+          <div><label data-i18n="calc.finish">Finish</label>
+            <div class="seg" id="c-fin"><button data-v="nat" aria-pressed="true"><i class="sw" style="background:#c98d52"></i><span data-i18n="fin.nat">Natural oil</span></button><button data-v="white" aria-pressed="false"><i class="sw" style="background:#e3cfae"></i><span data-i18n="fin.white">White oil</span></button><button data-v="smoked" aria-pressed="false"><i class="sw" style="background:#5b3a22"></i><span data-i18n="fin.smoked">Smoked (+6%)</span></button></div></div>
+          <div><label for="c-qty" data-i18n="calc.qty">Quantity</label>
+            <div class="qtyrow"><input type="range" id="c-range" min="5" max="300" step="5" value="60" aria-label="Quantity"><input type="number" id="c-qty" min="1" max="2000" value="60"></div></div>
+          <div><label data-i18n="calc.delivery">Delivery (Incoterms® 2020)</label>
+            <div class="seg" id="c-del"><button data-v="dap" aria-pressed="true">DAP Česko</button><button data-v="exw" aria-pressed="false">EXW Lviv</button></div></div>
+          <p style="font-size:14px;opacity:.8" data-i18n="calc.disc">Volume discount: 5% from 50 units, 8% from 100, 12% from 200.</p>
+        </div>
+        <div class="receipt" aria-live="polite">
+          <h3 data-i18n="calc.quote">Indicative quote</h3>
+          <table><tbody id="r-body"></tbody><tbody><tr class="total"><td data-i18n="calc.total">Total</td><td id="r-total"></td></tr></tbody></table>
+          <div class="warn" id="r-warn" hidden data-i18n="calc.moq">Below the 20-unit minimum order. We can add your items to a groupage shipment on request.</div>
+          <p class="note" data-i18n="calc.note">Prices in EUR excluding Czech VAT (21%), which is charged on import. Final price is confirmed in a written offer.</p>
+          <button class="btn btn-stamp" id="r-send" style="width:100%;justify-content:center" data-i18n="calc.send">Request this offer</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="in why">
+      <div class="workshop" role="img" aria-label="Carpenter finishing an oak table in a workshop"><span class="cap" data-i18n="why.cap">Partner workshop, Lviv region</span></div>
+      <div>
+        <h2 data-i18n="why.title">Why Czech buyers choose us</h2>
+        <div class="points">
+          <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="9"/></svg><span data-i18n="why.p1t">Lower cost</span></h3><p data-i18n="why.p1">Direct from the factory, no middlemen: 20–25% below Western European brands.</p></div>
+          <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span data-i18n="why.p2t">Weekly trucks</span></h3><p data-i18n="why.p2">Groupage every week and a partner warehouse near Prague for fast replenishment.</p></div>
+          <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 5 14h14z"/><path d="M12 14v7"/></svg><span data-i18n="why.p3t">Real solid wood</span></h3><p data-i18n="why.p3">FSC-certified oak and ash. No chipboard, no veneer on load-bearing parts.</p></div>
+          <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg><span data-i18n="why.p4t">Your language</span></h3><p data-i18n="why.p4">One manager for your account who speaks English, Czech and Ukrainian.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wash" id="gallery">
+    <div class="in">
+      <h2 data-i18n="g.title">Interiors we furnish</h2>
+      <p class="lead" style="margin-bottom:28px" data-i18n="g.lead">Restaurants, offices and hotels our collections are designed for. Tap a photo to enlarge it.</p>
+      <div class="gal" id="gal">
+        <button class="gi big" data-src="images/horeca.webp"><img src="images/horeca.webp" alt="" loading="lazy"><span data-i18n="g.1">Restaurant · HoReCa dining sets</span></button>
+        <button class="gi" data-src="images/office.webp"><img src="images/office.webp" alt="" loading="lazy"><span data-i18n="g.2">Office · Hoverla desks</span></button>
+        <button class="gi" data-src="images/meeting.webp"><img src="images/meeting.webp" alt="" loading="lazy"><span data-i18n="g.3">Boardroom · Gorgany table</span></button>
+        <button class="gi" data-src="images/hotel.webp"><img src="images/hotel.webp" alt="" loading="lazy"><span data-i18n="g.4">Hotel room collection</span></button>
+        <button class="gi" data-src="images/bench.webp"><img src="images/bench.webp" alt="" loading="lazy"><span data-i18n="g.5">Hotel lobby · Synevyr bench</span></button>
+      </div>
+      <p class="src" data-i18n="g.note">Photos are AI-generated visualisations of the Karpaty Wood collections.</p>
+    </div>
+  </section>
+  <dialog id="lb" aria-label="Photo"><img alt=""><div class="bar"><button id="lb-prev" aria-label="Previous">←</button><span id="lb-cap"></span><span style="display:flex;gap:8px"><button id="lb-next" aria-label="Next">→</button><button id="lb-close" aria-label="Close">×</button></span></div></dialog>
+
+  <section class="band" id="logistics">
+    <div class="in">
+      <h2 data-i18n="l.title">From Lviv to Prague in under a week</h2>
+      <p class="lead" style="margin-bottom:28px" data-i18n="l.lead">Weekly groupage trucks on the main route via Poland, with a backup route via Slovakia if the border queue grows.</p>
+      <div class="logi">
+        <div class="fig" id="map" role="img" aria-label="Map of delivery routes from Lviv to Prague"><svg id="map-svg"></svg>
+          <div class="legend"><span><i></i><span data-i18n="l.main">Main route via Poland</span></span><span><i class="alt"></i><span data-i18n="l.alt">Backup via Slovakia</span></span></div></div>
+        <dl class="kv">
+          <div><dt data-i18n="l.k1">Distance Lviv → Praha</dt><dd>≈ 900 km</dd></div>
+          <div><dt data-i18n="l.k2">Transit time</dt><dd data-i18n="l.v2">3–5 days</dd></div>
+          <div><dt data-i18n="l.k3">Departures</dt><dd data-i18n="l.v3">Weekly groupage</dd></div>
+          <div><dt data-i18n="l.k4">Border crossing</dt><dd>Krakovets – Korczowa</dd></div>
+          <div><dt data-i18n="l.k5">Customs documents</dt><dd>EUR.1 · CMR · invoice</dd></div>
+          <div><dt data-i18n="l.k6">Partner warehouse</dt><dd data-i18n="l.v6">Prague region, CZ</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wash" id="terms">
+    <div class="in">
+      <h2 data-i18n="terms.title">Terms of cooperation</h2>
+      <p class="lead" style="margin-bottom:30px" data-i18n="terms.lead">Standard conditions for distributors and project buyers. Larger projects are negotiated individually.</p>
+      <div class="terms">
+        <div class="tbl"><table><tbody>
+          <tr><td data-i18n="t.moq">Minimum order</td><td data-i18n="t.moqv">20 units or €10,000</td></tr>
+          <tr><td data-i18n="t.inc">Incoterms® 2020</td><td data-i18n="t.incv">DAP any city in Czechia, or EXW Lviv</td></tr>
+          <tr><td data-i18n="t.lead">Lead time</td><td data-i18n="t.leadv">3–5 weeks production + 3–5 days transport</td></tr>
+          <tr><td data-i18n="t.pay">Payment</td><td data-i18n="t.payv">30% prepayment, 70% before shipment; EUR via SEPA</td></tr>
+          <tr><td data-i18n="t.cus">Customs</td><td data-i18n="t.cusv">We issue the origin declaration (EUR.1); 0% EU duty</td></tr>
+          <tr><td data-i18n="t.sam">Samples</td><td data-i18n="t.samv">Free for distributors after a signed letter of intent</td></tr>
+          <tr><td data-i18n="t.war">Warranty</td><td data-i18n="t.warv">5 years on frames, 2 years on finishes</td></tr>
+        </tbody></table></div>
+        <ol class="steps">
+          <li><div><h3 data-i18n="s1t">Send a request</h3><p data-i18n="s1">Product, quantity, finish and delivery city.</p></div></li>
+          <li><div><h3 data-i18n="s2t">Offer in 24 hours</h3><p data-i18n="s2">Written offer in EUR with delivery schedule.</p></div></li>
+          <li><div><h3 data-i18n="s3t">Approve samples</h3><p data-i18n="s3">In person in Prague or on a video call from the workshop.</p></div></li>
+          <li><div><h3 data-i18n="s4t">Production and delivery</h3><p data-i18n="s4">Photo reports from production and tracked transport to your door.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="market">
+    <div class="in market">
+      <div>
+        <h2 data-i18n="m.title">Target market: Czech Republic</h2>
+        <p class="lead" data-i18n="m.lead">Czechia imports billions of dollars of furniture a year, and Ukrainian producers still hold well under 1% of it. We work with distributors, HoReCa and office fit-out companies.</p>
+        <div class="langbox"><span>English</span><span>Čeština</span><span>Українська</span></div>
+      </div>
+      <div>
+        <h3 style="margin-bottom:16px" data-i18n="m.chart">Furniture (HS 94), 2024, USD</h3>
+        <div class="bars">
+          <div class="bar"><b><span data-i18n="m.cz">Czech imports, all countries</span><span>4.53 bn</span></b><i style="width:100%"></i></div>
+          <div class="bar ua"><b><span data-i18n="m.ua">Ukraine's exports to Czechia</span><span>20.5 m</span></b><i style="width:1.5%;min-width:6px"></i></div>
+        </div>
+        <p class="src"><span data-i18n="m.src">Source: UN Comtrade via</span> <a href="https://tradingeconomics.com/czech-republic/imports/furniture-lighting-signs-prefabricated-buildings" target="_blank" rel="noopener">Trading Economics</a>, <a href="https://tradingeconomics.com/ukraine/exports/czech-republic/furniture-lighting-signs-prefabricated-buildings" target="_blank" rel="noopener">2024</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wash" id="faq">
+    <div class="in">
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details><summary data-i18n="q1">Do I pay import duty in the Czech Republic?</summary><p data-i18n="a1">No. Furniture of Ukrainian origin enters the EU duty-free under the Deep and Comprehensive Free Trade Area. Czech VAT of 21% is charged on import as usual.</p></details>
+        <details><summary data-i18n="q2">Can you make furniture to our design?</summary><p data-i18n="a2">Yes. Send drawings or a reference photo; we prepare technical drawings and a prototype within 2–3 weeks.</p></details>
+        <details><summary data-i18n="q3">Which certificates do you provide?</summary><p data-i18n="a3">FSC chain-of-custody for timber, REACH declarations for finishes, EN 15373 / EN 16139 strength tests for contract seating on request.</p></details>
+        <details><summary data-i18n="q4">Is the war a risk for my deliveries?</summary><p data-i18n="a4">We keep 1–2 months of stock in a partner warehouse near Prague and use two routes, via Poland and via Slovakia.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="contact">
+    <div class="in contact">
+      <div class="info">
+        <h2 data-i18n="c.title">Request an offer</h2>
+        <p class="lead" data-i18n="c.lead">The form opens your email app with the request ready to send.</p>
+        <dl>
+          <div><dt>Email</dt><dd><a href="mailto:karpatywood.export@outlook.com">karpatywood.export@outlook.com</a></dd></div>
+          <div><dt data-i18n="c.office">Office</dt><dd data-i18n="c.officev">Lviv, Ukraine · warehouse: Prague region</dd></div>
+          <div><dt data-i18n="c.hours">Hours</dt><dd data-i18n="c.hoursv">Mon–Fri, 9:00–18:00 CET</dd></div>
+        </dl>
+      </div>
+      <form id="form" novalidate>
+        <div class="row">
+          <div><label for="f-name" data-i18n="f.name">Name</label><input id="f-name" required autocomplete="name" placeholder="Jan Novák"></div>
+          <div><label for="f-company" data-i18n="f.company">Company</label><input id="f-company" required autocomplete="organization" placeholder="Nábytek Praha s.r.o."></div>
+        </div>
+        <div class="row">
+          <div><label for="f-email">Email</label><input id="f-email" type="email" required autocomplete="email" placeholder="jan@firma.cz"></div>
+          <div><label for="f-city" data-i18n="f.city">Delivery city</label><input id="f-city" placeholder="Praha"></div>
+        </div>
+        <div><label for="f-msg" data-i18n="f.msg">Request</label><textarea id="f-msg"></textarea><p class="hint" data-i18n="f.hint">Tip: use the calculator above and the details will be filled in here.</p></div>
+        <div class="ok" id="f-ok" hidden data-i18n="f.ok">Your email app should open now. If it doesn't, write to karpatywood.export@outlook.com.</div>
+        <button class="btn btn-stamp" type="submit" data-i18n="f.send">Send request</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<button id="top-btn" aria-label="Back to top">↑</button>
+<footer>
+  <div class="foot">
+    <div><div class="logo"><span class="mark"><img src="images/logo-icon.webp" alt="" width="42" height="42"></span><span class="wm"><b>KARPATY</b><small>wood</small></span></div><span data-i18n="ft.tag">Ukrainian solid wood furniture for Czech business</span></div>
+    <div>Email: <a href="mailto:karpatywood.export@outlook.com">karpatywood.export@outlook.com</a><br><a href="catalog.pdf" download data-i18n="cat.pdf">Catalog PDF</a> · <a href="privacy.html" data-i18n="ft.privacy">Privacy policy</a>
+      <div class="social" id="social"></div></div>
+  </div>
+  <div class="legal">
+    <span>© Сергій Передрій, 2026 · <a href="mailto:karpatywood.export@outlook.com">karpatywood.export@outlook.com</a></span>
+    <span><strong>Навчальний демонстраційний сайт</strong> · <span data-i18n="ft.demo">educational demo website, prices are sample figures</span></span>
+  </div>
+</footer>
+
+<script>
+{
+const P=[
+ {id:"horeca",cat:"horeca",img:"images/horeca.webp",price:650,log:60,tag:"Bestseller",
+  name:{en:"HoReCa dining set",cs:"Jídelní set HoReCa",uk:"Обідній комплект HoReCa"},
+  text:{en:"Table 140×80 cm and 4 chairs with reinforced joints and wear-resistant lacquer for restaurants and cafés.",cs:"Stůl 140×80 cm a 4 židle se zesílenými spoji a odolným lakem pro restaurace a kavárny.",uk:"Стіл 140×80 см і 4 стільці з посиленими з'єднаннями та зносостійким лаком для ресторанів і кав'ярень."},
+  spec:{size:"140×80×75 cm",unit:{en:"set",cs:"set",uk:"компл."}},icon:'<path d="M10 40H110M20 40V100M100 40V100M28 56H92"/>'},
+ {id:"chair",cat:"horeca",img:"images/chair.webp",price:120,log:12,
+  name:{en:"Bistro chair Tatra",cs:"Bistro židle Tatra",uk:"Стілець Bistro Tatra"},
+  text:{en:"Stackable solid oak chair, tested for contract use. Seat in oak or upholstered in 6 fabrics.",cs:"Stohovatelná židle z masivního dubu, testovaná pro komerční provoz. Sedák dub nebo čalouněný.",uk:"Стілець із масиву дуба, що штабелюється, для комерційного використання. Сидіння дуб або м'яке."},
+  spec:{size:"45×52×82 cm",unit:{en:"pc",cs:"ks",uk:"шт."}},icon:'<path d="M35 20V100M35 60H85V100M85 60V60M35 60Q35 40 45 40H80"/>'},
+ {id:"desk",cat:"office",img:"images/office.webp",price:390,log:35,
+  name:{en:"Office desk Hoverla",cs:"Kancelářský stůl Hoverla",uk:"Офісний стіл Hoverla"},
+  text:{en:"Solid oak top 160×80 cm on a powder-coated steel frame with cable tray.",cs:"Deska z masivního dubu 160×80 cm na ocelovém rámu s kabelovým žlabem.",uk:"Стільниця з масиву дуба 160×80 см на сталевій рамі з кабель-каналом."},
+  spec:{size:"160×80×74 cm",unit:{en:"pc",cs:"ks",uk:"шт."}},icon:'<path d="M8 40H112M18 40V100M102 40V100"/><rect x="66" y="48" width="28" height="30" rx="2"/>'},
+ {id:"meeting",cat:"office",img:"images/meeting.webp",price:980,log:80,
+  name:{en:"Meeting table Gorgany",cs:"Jednací stůl Gorgany",uk:"Стіл для нарад Gorgany"},
+  text:{en:"Table for 8–10 people with a live-edge option and built-in power module.",cs:"Stůl pro 8–10 osob, volitelně s přírodní hranou a zabudovaným napájením.",uk:"Стіл на 8–10 осіб, опційно з живим краєм і вбудованим модулем живлення."},
+  spec:{size:"280×110×75 cm",unit:{en:"pc",cs:"ks",uk:"шт."}},icon:'<path d="M5 45Q60 35 115 45M20 45V100M100 45V100"/>'},
+ {id:"room",cat:"hotel",img:"images/hotel.webp",price:1450,log:120,
+  name:{en:"Hotel room set",cs:"Hotelový pokojový set",uk:"Комплект для готельного номера"},
+  text:{en:"Double bed, 2 bedside tables, wardrobe and luggage rack. Private label for hotel chains.",cs:"Manželská postel, 2 noční stolky, skříň a stojan na zavazadla. Možnost privátní značky.",uk:"Двоспальне ліжко, 2 тумби, шафа і підставка для багажу. Private label для мереж."},
+  spec:{size:"160×200 cm",unit:{en:"room",cs:"pokoj",uk:"номер"}},icon:'<path d="M12 95V55H108V95M12 75H108M24 55V35H96V55"/>'},
+ {id:"bench",cat:"hotel",img:"images/bench.webp",price:280,log:25,
+  name:{en:"Lobby bench Synevyr",cs:"Lavice do lobby Synevyr",uk:"Лава для лобі Synevyr"},
+  text:{en:"Solid ash bench for lobbies and corridors, 180 cm, optional seat cushion.",cs:"Lavice z masivního jasanu do lobby a chodeb, 180 cm, volitelný polštář.",uk:"Лава з масиву ясена для лобі та коридорів, 180 см, опційно з подушкою."},
+  spec:{size:"180×40×45 cm",unit:{en:"pc",cs:"ks",uk:"шт."}},icon:'<path d="M8 55H112M8 70H112M20 70V100M100 70V100"/>'}
+];
+const T={
+cs:{"nav.catalog":"Katalog","nav.calc":"Kalkulačka","nav.terms":"Podmínky","nav.contact":"Kontakt","hero.stamp":"VYROBENO NA UKRAJINĚ · DODÁNO DO ČR","hero.title":"Nábytek z masivního dubu pro české firmy","hero.text":"Dodáváme distributorům, restauracím, hotelům a kancelářím v Česku nábytek z dubu a jasanu z karpatských dílen, o 20–25 % levněji než západoevropské značky.","hero.cta1":"Spočítat objednávku","hero.cta2":"Zobrazit katalog","route.days":"dní","route.sub":"Lvov → až k vám do Česka","facts.duty":"clo EU díky DCFTA EU–Ukrajina","facts.moq":"kusů minimální objednávka","facts.years":"let","facts.warranty":"záruka na masivní konstrukce","facts.reply":"na nabídku v EUR","cat.title":"Katalog","cat.lead":"Komorově sušený dub a jasan, oleje a laky v souladu s REACH, ploché balení pro paletovou přepravu.","f.all":"Vše","f.office":"Kancelář","f.hotel":"Hotel","calc.title":"Cenová kalkulačka","calc.lead":"Vyberte produkt, dřevo a množství a uvidíte orientační B2B cenu se slevou, dopravou a dodací lhůtou.","calc.product":"Produkt","calc.wood":"Dřevo","w.oak":"Dub","w.ash":"Jasan (−8 %)","calc.qty":"Množství","calc.delivery":"Dodání (Incoterms® 2020)","calc.disc":"Množstevní sleva: 5 % od 50 ks, 8 % od 100, 12 % od 200.","calc.quote":"Orientační nabídka","calc.total":"Celkem","calc.moq":"Pod minimální objednávkou 20 ks. Na přání přidáme zboží do sběrné zásilky.","calc.note":"Ceny v EUR bez české DPH (21 %), která se platí při dovozu. Konečnou cenu potvrdíme písemnou nabídkou.","calc.send":"Poptat tuto nabídku","why.cap":"Partnerská dílna, Lvovská oblast","why.title":"Proč si nás vybírají čeští odběratelé","why.p1t":"Nižší cena","why.p1":"Přímo z výroby bez prostředníků: o 20–25 % levněji než západoevropské značky.","why.p2t":"Kamiony každý týden","why.p2":"Sběrná doprava každý týden a partnerský sklad u Prahy.","why.p3t":"Skutečný masiv","why.p3":"Dub a jasan s certifikací FSC. Žádná dřevotříska v nosných dílech.","why.p4t":"Váš jazyk","why.p4":"Jeden manažer, který mluví anglicky, česky a ukrajinsky.","terms.title":"Podmínky spolupráce","terms.lead":"Standardní podmínky pro distributory a projektové zákazníky. Větší projekty řešíme individuálně.","t.moq":"Minimální objednávka","t.moqv":"20 ks nebo 10 000 €","t.inc":"Incoterms® 2020","t.incv":"DAP kamkoli v ČR, nebo EXW Lvov","t.lead":"Dodací lhůta","t.leadv":"3–5 týdnů výroba + 3–5 dní doprava","t.pay":"Platba","t.payv":"30 % záloha, 70 % před odesláním; EUR přes SEPA","t.cus":"Clo","t.cusv":"Vystavíme doklad o původu (EUR.1); clo EU 0 %","t.sam":"Vzorky","t.samv":"Zdarma pro distributory po podpisu LOI","t.war":"Záruka","t.warv":"5 let na konstrukci, 2 roky na povrch","s1t":"Pošlete poptávku","s1":"Produkt, množství, povrch a místo dodání.","s2t":"Nabídka do 24 hodin","s2":"Písemná nabídka v EUR s harmonogramem dodání.","s3t":"Schvalte vzorky","s3":"Osobně v Praze nebo přes videohovor z dílny.","s4t":"Výroba a dodání","s4":"Fotoreporty z výroby a sledovaná doprava až k vám.","m.title":"Cílový trh: Česká republika","m.lead":"Česko ročně dováží nábytek za miliardy dolarů a ukrajinští výrobci mají stále méně než 1 %. Spolupracujeme s distributory, HoReCa a firmami vybavujícími kanceláře.","m.chart":"Nábytek (HS 94), 2024, USD","m.cz":"Dovoz do ČR ze všech zemí","m.ua":"Vývoz Ukrajiny do ČR","m.src":"Zdroj: UN Comtrade přes","q1":"Platím v Česku dovozní clo?","a1":"Ne. Nábytek ukrajinského původu se do EU dováží bez cla v rámci DCFTA. Česká DPH 21 % se platí při dovozu jako obvykle.","q2":"Vyrobíte nábytek podle našeho návrhu?","a2":"Ano. Pošlete výkresy nebo fotografii, připravíme technické výkresy a prototyp do 2–3 týdnů.","q3":"Jaké certifikáty dodáváte?","a3":"FSC chain-of-custody pro dřevo, prohlášení REACH pro povrchové úpravy, na vyžádání zkoušky pevnosti EN 15373 / EN 16139.","q4":"Je válka riziko pro dodávky?","a4":"Držíme zásobu na 1–2 měsíce v partnerském skladu u Prahy a používáme dvě trasy, přes Polsko a přes Slovensko.","c.title":"Poptat nabídku","c.lead":"Formulář otevře váš e-mail s připravenou poptávkou.","c.office":"Kancelář","c.officev":"Lvov, Ukrajina · sklad: Středočeský kraj","c.hours":"Pracovní doba","c.hoursv":"Po–Pá, 9:00–18:00 SEČ","f.name":"Jméno","f.company":"Firma","f.city":"Místo dodání","f.msg":"Poptávka","f.hint":"Tip: použijte kalkulačku výše a údaje se doplní sem.","f.ok":"Nyní by se měl otevřít váš e-mail. Pokud ne, napište na karpatywood.export@outlook.com.","f.send":"Odeslat poptávku","ft.tag":"Ukrajinský masivní nábytek pro české firmy","ft.demo":"výukový demonstrační web, ceny jsou ukázkové",
+ "r.unit":"Cena za jednotku","r.qty":"Množství","r.sub":"Mezisoučet","r.disc":"Množstevní sleva","r.del":"Doprava","r.incl":"v ceně (DAP)","r.exw":"EXW: bez dopravy","r.time":"Dodací lhůta","r.weeks":"týdny","r.weeks5":"týdnů","r.days":"dní","more":"Do kalkulačky","from":"od"},
+uk:{"nav.catalog":"Каталог","nav.calc":"Калькулятор","nav.terms":"Умови","nav.contact":"Контакти","hero.stamp":"ЗРОБЛЕНО В УКРАЇНІ · ДОСТАВКА В ЧЕХІЮ","hero.title":"Меблі з масиву дуба для чеського бізнесу","hero.text":"Постачаємо дистриб'юторам, ресторанам, готелям і офісам у Чехії меблі з дуба та ясена від карпатських майстерень на 20–25% дешевше за західноєвропейські бренди.","hero.cta1":"Розрахувати замовлення","hero.cta2":"Дивитися каталог","route.days":"днів","route.sub":"Львів → до ваших дверей у Чехії","facts.duty":"мито ЄС завдяки ПВЗВТ Україна–ЄС","facts.moq":"одиниць мінімальне замовлення","facts.years":"р.","facts.warranty":"гарантія на каркаси з масиву","facts.reply":"на пропозицію в EUR","cat.title":"Каталог","cat.lead":"Камерної сушки дуб і ясен, олії та лаки згідно з REACH, пласке пакування для палетної доставки.","f.all":"Усі","f.office":"Офіс","f.hotel":"Готель","calc.title":"Калькулятор ціни","calc.lead":"Оберіть товар, деревину й кількість, щоб побачити орієнтовну B2B-ціну зі знижкою, доставкою та строком.","calc.product":"Товар","calc.wood":"Деревина","w.oak":"Дуб","w.ash":"Ясен (−8%)","calc.qty":"Кількість","calc.delivery":"Доставка (Incoterms® 2020)","calc.disc":"Знижка за обсяг: 5% від 50 од., 8% від 100, 12% від 200.","calc.quote":"Орієнтовна пропозиція","calc.total":"Разом","calc.moq":"Менше мінімального замовлення 20 од. На запит додамо товар у збірну відправку.","calc.note":"Ціни в EUR без чеського ПДВ (21%), який сплачується при імпорті. Остаточну ціну підтверджуємо письмовою пропозицією.","calc.send":"Запросити цю пропозицію","why.cap":"Партнерська майстерня, Львівщина","why.title":"Чому нас обирають чеські покупці","why.p1t":"Нижча ціна","why.p1":"Напряму з виробництва без посередників: на 20–25% дешевше за західноєвропейські бренди.","why.p2t":"Щотижневі рейси","why.p2":"Збірні вантажі щотижня та партнерський склад біля Праги.","why.p3t":"Справжній масив","why.p3":"Дуб і ясен із сертифікатом FSC. Жодного ДСП у несучих деталях.","why.p4t":"Ваша мова","why.p4":"Один менеджер, який говорить англійською, чеською та українською.","terms.title":"Умови співпраці","terms.lead":"Стандартні умови для дистриб'юторів і проєктних покупців. Великі проєкти обговорюємо індивідуально.","t.moq":"Мінімальне замовлення","t.moqv":"20 од. або 10 000 €","t.inc":"Incoterms® 2020","t.incv":"DAP будь-яке місто Чехії або EXW Львів","t.lead":"Строк","t.leadv":"3–5 тижнів виробництво + 3–5 днів доставка","t.pay":"Оплата","t.payv":"30% передоплата, 70% перед відвантаженням; EUR через SEPA","t.cus":"Митниця","t.cusv":"Оформлюємо декларацію походження (EUR.1); мито ЄС 0%","t.sam":"Зразки","t.samv":"Безкоштовно для дистриб'юторів після підписання LOI","t.war":"Гарантія","t.warv":"5 років на каркас, 2 роки на покриття","s1t":"Надішліть запит","s1":"Товар, кількість, покриття та місто доставки.","s2t":"Пропозиція за 24 години","s2":"Письмова пропозиція в EUR із графіком доставки.","s3t":"Погодьте зразки","s3":"Особисто в Празі або відеодзвінком із майстерні.","s4t":"Виробництво і доставка","s4":"Фотозвіти з виробництва та відстеження доставки.","m.title":"Цільовий ринок: Чехія","m.lead":"Чехія щороку імпортує меблів на мільярди доларів, а частка українських виробників досі менше 1%. Працюємо з дистриб'юторами, HoReCa та компаніями, що облаштовують офіси.","m.chart":"Меблі (HS 94), 2024, USD","m.cz":"Імпорт Чехії з усіх країн","m.ua":"Експорт України до Чехії","m.src":"Джерело: UN Comtrade через","q1":"Чи сплачую я ввізне мито в Чехії?","a1":"Ні. Меблі українського походження ввозяться в ЄС без мита в межах ПВЗВТ. Чеський ПДВ 21% сплачується при імпорті як зазвичай.","q2":"Чи виготовите ви меблі за нашим дизайном?","a2":"Так. Надішліть креслення або фото, ми підготуємо технічні креслення та прототип за 2–3 тижні.","q3":"Які сертифікати ви надаєте?","a3":"FSC chain-of-custody на деревину, декларації REACH на покриття, на запит випробування міцності EN 15373 / EN 16139.","q4":"Чи є війна ризиком для поставок?","a4":"Тримаємо запас на 1–2 місяці на партнерському складі біля Праги та використовуємо два маршрути: через Польщу і через Словаччину.","c.title":"Запросити пропозицію","c.lead":"Форма відкриє вашу пошту з готовим запитом.","c.office":"Офіс","c.officev":"Львів, Україна · склад: регіон Праги","c.hours":"Графік","c.hoursv":"Пн–Пт, 9:00–18:00 CET","f.name":"Ім'я","f.company":"Компанія","f.city":"Місто доставки","f.msg":"Запит","f.hint":"Порада: скористайтеся калькулятором вище, і дані підставляться сюди.","f.ok":"Зараз має відкритися ваша пошта. Якщо ні, напишіть на karpatywood.export@outlook.com.","f.send":"Надіслати запит","ft.tag":"Українські меблі з масиву для чеського бізнесу","ft.demo":"навчальний демонстраційний сайт, ціни умовні",
+ "r.unit":"Ціна за одиницю","r.qty":"Кількість","r.sub":"Проміжна сума","r.disc":"Знижка за обсяг","r.del":"Доставка","r.incl":"включено (DAP)","r.exw":"EXW: без доставки","r.time":"Строк поставки","r.weeks":"тижні","r.weeks5":"тижнів","r.days":"днів","more":"У калькулятор","from":"від"},
+en:{"r.unit":"Unit price","r.qty":"Quantity","r.sub":"Subtotal","r.disc":"Volume discount","r.del":"Delivery","r.incl":"included (DAP)","r.exw":"EXW: transport not included","r.time":"Lead time","r.weeks":"weeks","r.weeks5":"weeks","r.days":"days","more":"Add to calculator","from":"from"}
+};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const orig={};$$("[data-i18n]").forEach(el=>orig[el.dataset.i18n]=el.textContent);
+let lang="en";
+try{const s=localStorage.getItem("kw-lang");if(s&&T[s])lang=s}catch(e){}
+const t=k=>(T[lang]&&T[lang][k])||T.en[k]||orig[k]||k;
+const eur=n=>"€"+Math.round(n).toLocaleString(lang==="en"?"en-GB":lang==="cs"?"cs-CZ":"uk-UA");
+const st={p:"horeca",wood:"oak",fin:"nat",qty:60,del:"dap",f:"all"};
+/* paste the page addresses here once the social pages exist */
+const SOCIAL={linkedin:"",facebook:""};
+Object.assign(T.en,{"fin.nat":"Natural oil","fin.white":"White oil","fin.smoked":"Smoked (+6%)","r.fin":"Finish"});
+Object.assign(T.cs,{"nav.gallery":"Interiéry","cat.pdf":"Katalog PDF","calc.finish":"Povrchová úprava","fin.nat":"Přírodní olej","fin.white":"Bílý olej","fin.smoked":"Kouřový (+6 %)","r.fin":"Povrch","g.title":"Interiéry, které vybavujeme","g.lead":"Restaurace, kanceláře a hotely, pro které jsou naše kolekce navrženy. Klepnutím fotku zvětšíte.","g.1":"Restaurace · jídelní sety HoReCa","g.2":"Kancelář · stoly Hoverla","g.3":"Zasedačka · stůl Gorgany","g.4":"Hotelový pokoj","g.5":"Hotelové lobby · lavice Synevyr","g.note":"Fotografie jsou vizualizace kolekcí Karpaty Wood vytvořené AI.","l.title":"Ze Lvova do Prahy za méně než týden","l.lead":"Sběrné kamiony každý týden po hlavní trase přes Polsko a záložní trasa přes Slovensko při frontách na hranici.","l.main":"Hlavní trasa přes Polsko","l.alt":"Záložní přes Slovensko","l.k1":"Vzdálenost Lvov → Praha","l.k2":"Doba přepravy","l.v2":"3–5 dní","l.k3":"Odjezdy","l.v3":"Sběrná doprava každý týden","l.k4":"Hraniční přechod","l.k5":"Celní doklady","l.k6":"Partnerský sklad","l.v6":"Středočeský kraj, ČR","ft.privacy":"Ochrana soukromí"});
+Object.assign(T.uk,{"nav.gallery":"Інтер'єри","cat.pdf":"Каталог PDF","calc.finish":"Покриття","fin.nat":"Натуральна олія","fin.white":"Біла олія","fin.smoked":"Копчений (+6%)","r.fin":"Покриття","g.title":"Інтер'єри, які ми облаштовуємо","g.lead":"Ресторани, офіси й готелі, для яких створені наші колекції. Натисніть на фото, щоб збільшити.","g.1":"Ресторан · комплекти HoReCa","g.2":"Офіс · столи Hoverla","g.3":"Переговорна · стіл Gorgany","g.4":"Готельний номер","g.5":"Лобі готелю · лава Synevyr","g.note":"Фото є AI-візуалізаціями колекцій Karpaty Wood.","l.title":"Зі Львова до Праги менш ніж за тиждень","l.lead":"Щотижневі збірні вантажівки основним маршрутом через Польщу та резервний маршрут через Словаччину, якщо на кордоні черги.","l.main":"Основний маршрут через Польщу","l.alt":"Резервний через Словаччину","l.k1":"Відстань Львів → Прага","l.k2":"Час у дорозі","l.v2":"3–5 днів","l.k3":"Відправлення","l.v3":"Збірні вантажі щотижня","l.k4":"Пункт пропуску","l.k5":"Митні документи","l.k6":"Партнерський склад","l.v6":"регіон Праги, Чехія","ft.privacy":"Політика конфіденційності"});
+const FINK={nat:"fin.nat",white:"fin.white",smoked:"fin.smoked"};
+const finName=()=>t(FINK[st.fin]).replace(/\s*\(.*\)/,"");
+
+function cards(){
+  $("#grid").innerHTML=P.map(p=>`<article class="card" data-cat="${p.cat}" ${st.f!=="all"&&st.f!==p.cat?"hidden":""}>
+    <div class="pic"><svg viewBox="0 0 120 120" fill="none" stroke="#8a5a2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${p.icon}</svg><img src="${p.img}" alt="${p.name[lang]}" loading="lazy" onerror="this.remove()">${p.tag?`<span class="tag">${p.tag}</span>`:""}</div>
+    <div class="body"><h3>${p.name[lang]}</h3><p>${p.text[lang]}</p>
+    <dl class="spec"><dt>${lang==="uk"?"Розмір":lang==="cs"?"Rozměr":"Size"}</dt><dd>${p.spec.size}</dd><dt>${lang==="uk"?"Деревина":lang==="cs"?"Dřevo":"Wood"}</dt><dd>${t("w.oak")} / ${t("w.ash").replace(/\s*\(.*\)/,"")}</dd></dl>
+    <div class="cardfoot"><span class="price"><small>${t("from")} </small>${eur(p.price)}<small> / ${p.spec.unit[lang]}</small></span><button class="mini" data-pick="${p.id}">${t("more")} →</button></div></div></article>`).join("");
+}
+function calc(){
+  const p=P.find(x=>x.id===st.p),q=Math.max(1,st.qty|0);
+  let unit=p.price*(st.wood==="ash"?.92:1)*(st.fin==="smoked"?1.06:1);
+  if(st.del==="exw")unit-=p.log;
+  const sub=unit*q,rate=q>=200?.12:q>=100?.08:q>=50?.05:0,disc=sub*rate,total=sub-disc;
+  const wk=q<=50?3:q<=150?4:5;
+  $("#r-body").innerHTML=[
+    [p.name[lang]+" · "+t(st.wood==="oak"?"w.oak":"w.ash").replace(/\s*\(.*\)/,""),""],
+    [t("r.fin"),finName()],[t("r.unit"),eur(unit)],[t("r.qty"),q+" "+p.spec.unit[lang]],[t("r.sub"),eur(sub)],
+    [t("r.disc")+(rate?` (${rate*100}%)`:""),rate?"−"+eur(disc):"—"],
+    [t("r.del"),st.del==="dap"?t("r.incl"):t("r.exw")],
+    [t("r.time"),`${wk} ${wk===5?t("r.weeks5"):t("r.weeks")} + ${st.del==="dap"?"3–5 "+t("r.days"):"EXW"}`]
+  ].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("");
+  $("#r-total").textContent=eur(total);
+  $("#r-warn").hidden=q>=20;
+  return {p,q,total,unit};
+}
+function apply(){
+  document.documentElement.lang=lang;
+  $$("[data-i18n]").forEach(el=>el.textContent=t(el.dataset.i18n));
+  $$(".langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+  $("#c-product").innerHTML=P.map(p=>`<option value="${p.id}" ${p.id===st.p?"selected":""}>${p.name[lang]} (${eur(p.price)})</option>`).join("");
+  $("#f-msg").placeholder=lang==="cs"?"Produkt, množství, povrch, termín…":lang==="uk"?"Товар, кількість, покриття, строк…":"Product, quantity, finish, deadline…";
+  cards();calc();drawMap();
+  if(lb.open)showLb(lbI);
+}
+/* socials */
+const ICON={linkedin:'<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zm7 0h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4z"/>',facebook:'<path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2h-2.6C11.3 2 10 3.6 10 6.2V8H8v3h2v11h4V11h2.7l.4-3z"/>'};
+$("#social").innerHTML=Object.entries(SOCIAL).filter(([k,u])=>u).map(([k,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${k}"><svg viewBox="0 0 24 24">${ICON[k]}</svg></a>`).join("");
+/* gallery lightbox */
+const lb=$("#lb"),gis=$$(".gi");let lbI=0;
+function showLb(i){lbI=(i+gis.length)%gis.length;const b=gis[lbI];lb.querySelector("img").src=b.dataset.src;$("#lb-cap").textContent=b.querySelector("span").textContent;if(!lb.open)lb.showModal()}
+gis.forEach((b,i)=>b.onclick=()=>showLb(i));
+$("#lb-next").onclick=()=>showLb(lbI+1);$("#lb-prev").onclick=()=>showLb(lbI-1);$("#lb-close").onclick=()=>lb.close();
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+document.addEventListener("keydown",e=>{if(!lb.open)return;if(e.key==="ArrowRight")showLb(lbI+1);if(e.key==="ArrowLeft")showLb(lbI-1)});
+/* logistics map, drawn at real pixel size */
+const CITY=[["Lviv",24.03,49.84,"main"],["Kraków",19.94,50.06,"main"],["Katowice",19.02,50.26,"main"],["Ostrava",18.29,49.82,"main"],["Brno",16.61,49.19,"both"],["Praha",14.42,50.08,"end"],["Uzhhorod",22.29,48.62,"alt"],["Košice",21.26,48.72,"alt"],["Žilina",18.74,49.22,"alt"]];
+const MAIN=["Lviv","Kraków","Katowice","Ostrava","Brno","Praha"],ALT=["Lviv","Uzhhorod","Košice","Žilina","Brno"];
+const CTRY={en:["UKRAINE","POLAND","SLOVAKIA","CZECHIA"],cs:["UKRAJINA","POLSKO","SLOVENSKO","ČESKO"],uk:["УКРАЇНА","ПОЛЬЩА","СЛОВАЧЧИНА","ЧЕХІЯ"]};
+const ms=$("#map-svg");
+function drawMap(){
+  const W=ms.clientWidth,H=ms.clientHeight;if(!W)return;
+  const L0=13.6,L1=24.9,B0=48.3,B1=50.6,k=Math.cos(49.5*Math.PI/180);
+  const pad={l:30,r:46,t:34,b:56};const sx=(W-pad.l-pad.r)/((L1-L0)*k),sy=(H-pad.t-pad.b)/(B1-B0),sc=Math.min(sx,sy);
+  const ox=pad.l+((W-pad.l-pad.r)-(L1-L0)*k*sc)/2,oy=pad.t+((H-pad.t-pad.b)-(B1-B0)*sc)/2;
+  const P=(lo,la)=>[ox+(lo-L0)*k*sc,oy+(B1-la)*sc];const C=n=>{const c=CITY.find(x=>x[0]===n);return P(c[1],c[2])};
+  const path=a=>a.map((n,i)=>{const[x,y]=C(n);return(i?"L":"M")+x.toFixed(1)+" "+y.toFixed(1)}).join(" ");
+  let dots="";for(let x=12;x<W;x+=18)for(let y=12;y<H;y+=18)dots+=`<circle cx="${x}" cy="${y}" r="1.1"/>`;
+  const cn=CTRY[lang],cp=[[23.9,49.25],[20.6,50.45],[19.9,48.55],[15.4,49.55]];
+  const narrow=W<520;
+  const label=c=>{const[x,y]=P(c[1],c[2]);const end=c[3]==="end"||c[0]==="Lviv";const up=["Kraków","Katowice","Praha","Lviv","Ostrava"].includes(c[0]);
+    if(narrow&&["Katowice","Košice","Žilina"].includes(c[0]))return `<circle cx="${x}" cy="${y}" r="3.5" fill="#9fc3b8"/>`;
+    return `<circle cx="${x}" cy="${y}" r="${end?7:4.5}" fill="${c[3]==="end"?"#ff5a1f":c[3]==="alt"?"#9fc3b8":"#c4813f"}" stroke="#123a33" stroke-width="2"/><text x="${x}" y="${up?y-13:y+22}" text-anchor="middle" fill="#fff" font-size="${end?15:13.5}" font-weight="${end?700:600}">${c[0]}</text>`};
+  ms.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  ms.innerHTML=`<g fill="rgba(255,255,255,.09)">${dots}</g>`+
+    cn.map((n,i)=>{if(narrow&&(i===1||i===2))return "";const[x,y]=P(...cp[i]);return `<text x="${x}" y="${y}" text-anchor="middle" fill="rgba(255,255,255,.32)" font-size="${narrow?11:13}" font-weight="700" letter-spacing="3">${n}</text>`}).join("")+
+    `<path d="${path(ALT)}" fill="none" stroke="#9fc3b8" stroke-width="2.5" stroke-dasharray="7 6" stroke-linejoin="round"/>`+
+    `<path id="route" d="${path(MAIN)}" fill="none" stroke="#c4813f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>`+
+    CITY.map(label).join("")+
+    (matchMedia("(prefers-reduced-motion: reduce)").matches?"":`<g><rect x="-11" y="-7" width="22" height="14" rx="3" fill="#ff5a1f" stroke="#fff" stroke-width="1.5"/><animateMotion dur="8s" repeatCount="indefinite" rotate="0"><mpath href="#route"/></animateMotion></g>`);
+}
+const mro=new ResizeObserver(drawMap);mro.observe(ms);
+/* active section in menu + back to top */
+const links=$$("#menu a");const secs=links.map(a=>$(a.getAttribute("href"))).filter(Boolean);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+secs.forEach(x=>io.observe(x));
+const tb=$("#top-btn");addEventListener("scroll",()=>tb.classList.toggle("show",scrollY>900),{passive:true});
+tb.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+$$(".langs button").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;try{localStorage.setItem("kw-lang",lang)}catch(e){}apply()});
+$$(".chip").forEach(c=>c.onclick=()=>{st.f=c.dataset.f;$$(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));$$(".card").forEach(k=>k.hidden=st.f!=="all"&&k.dataset.cat!==st.f)});
+$("#grid").addEventListener("click",e=>{const b=e.target.closest("[data-pick]");if(!b)return;st.p=b.dataset.pick;$("#c-product").value=st.p;calc();$("#calc").scrollIntoView()});
+$("#c-product").onchange=e=>{st.p=e.target.value;calc()};
+function seg(id,key){$$(id+" button").forEach(b=>b.onclick=()=>{st[key]=b.dataset.v;$$(id+" button").forEach(x=>x.setAttribute("aria-pressed",x===b));calc()})}
+seg("#c-wood","wood");seg("#c-del","del");seg("#c-fin","fin");
+$("#c-range").oninput=e=>{st.qty=+e.target.value;$("#c-qty").value=st.qty;calc()};
+$("#c-qty").oninput=e=>{st.qty=+e.target.value||0;$("#c-range").value=Math.min(300,Math.max(5,st.qty));calc()};
+$("#r-send").onclick=()=>{const r=calc();$("#f-msg").value=`${r.p.name[lang]} · ${t(st.wood==="oak"?"w.oak":"w.ash").replace(/\s*\(.*\)/,"")} · ${finName()} · ${r.q} ${r.p.spec.unit[lang]} · ${st.del==="dap"?"DAP Česko":"EXW Lviv"}\n${t("calc.quote")}: ${eur(r.total)}`;$("#contact").scrollIntoView();$("#f-name").focus({preventScroll:true})};
+$("#form").addEventListener("submit",e=>{e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const bad=["#f-name","#f-company","#f-email"].filter(id=>!$(id).checkValidity()||!v(id));
+  $$("#form input").forEach(i=>i.style.borderColor="");
+  if(bad.length){bad.forEach(id=>$(id).style.borderColor="#ff5a1f");$(bad[0]).focus();return}
+  const body=`${v("#f-msg")}\n\n${v("#f-name")}, ${v("#f-company")}\n${v("#f-email")}\n${v("#f-city")}`;
+  location.href=`mailto:karpatywood.export@outlook.com?subject=${encodeURIComponent("Karpaty Wood: "+v("#f-company"))}&body=${encodeURIComponent(body)}`;
+  $("#f-ok").hidden=false});
+const menu=$("#menu"),bur=$("#burger");
+bur.onclick=()=>{const o=menu.classList.toggle("open");bur.setAttribute("aria-expanded",o)};
+$$("#menu a").forEach(a=>a.onclick=()=>{menu.classList.remove("open");bur.setAttribute("aria-expanded",false)});
+/* wood-grain fallback behind the hero photo */
+const g=$("#grain");
+const drawGrain=()=>{const W=g.clientWidth,H=g.clientHeight;let s=7,out="";const rnd=()=>(s=s*16807%2147483647)/2147483647;
+  for(let i=0;i<26;i++){const y=H*i/25;let d=`M0 ${y}`;for(let x=0;x<=W;x+=W/8)d+=` Q${x+W/16} ${y+(rnd()-.5)*40} ${x+W/8} ${y+(rnd()-.5)*12}`;out+=`<path d="${d}" fill="none" stroke="#c4813f" stroke-opacity="${.12+rnd()*.2}" stroke-width="${1+rnd()*2}"/>`}
+  g.setAttribute("viewBox",`0 0 ${W} ${H}`);g.innerHTML=out};
+const ro=new ResizeObserver(drawGrain);ro.observe(g);
+apply();
+}
+</script>
+</body>
+</html>
